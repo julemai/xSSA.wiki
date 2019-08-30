@@ -4,7 +4,7 @@
 ## Abstract
 to be added
 
-## Step-by-Step tutorial
+## Step-by-step tutorial
 The step-by-step tutorial describes all the steps to estimate sensitivity indexes for a model that allows for multiple process options such as the hydrologic modeling framework [RAVEN](http://raven.uwaterloo.ca). It explains step-by-step on how to setup and adjust the provided codes. Details can be found [here](https://github.com/julemai/SA-MP/wiki/Step-by-step-tutorial).
 
 ## Examples
