@@ -10,4 +10,4 @@ Table of contents
 - [[Home]]
 - [[Step-by-step tutorial]]
 - [[Examples]]
-- [[Setup your own analysis]]
+- [[Setup your own model]]
