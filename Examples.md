@@ -95,8 +95,8 @@ python __run_xSSA.py -n 1000 -o "raven-salmon_model_runs.pkl"  -i "08KC001"
 The analysis for the 12 MOPEX benchmark catchments is following exactly the same procedure as for the Salmon River catchment.
 
 To run the analysis, for example, for the FRENCH BROAD RIVER AT ASHEVILLE catchment using K=1000 Sobol' reference parameter sets, one can run:
-```
-run __run_xSSA.py -n 1000 -o "raven-runs-03451500.pkl"  -i "03451500" 
+```(python)
+python __run_xSSA.py -n 1000 -o "raven-runs-03451500.pkl"  -i "03451500" 
 ```
 
 Basin metadata are given in the file `basin_physical_characteristics.txt`.
