@@ -36,9 +36,25 @@ The script will run the analysis for the weighted model if `do_weighted_model = 
     </font>
 </figure>
 
- 
-
-
 ## Salmon River catchment using RAVEN hydrologic modeling framework
+
+As a real world example we analyzed the hydrologic modelling framework RAVEN with its flexibility regarding model structure. The example catchment we used is the Salmon River in British Columbia, Canada (Figure 3). The Salmon River catchment located in the Canadian Rocky Mountains in British Columbia is selected as the study watershed. The domain is depicted in Figure 3A and was chosen only for the purpose of demonstrating the proposed method. The catchment drains towards a Water Survey Canada (WSC) streamflow gauge station near Prince George (WSC ID 08KC001; latitude 54.09639&#x00B0;N, latitude -122.67972&#x00B0;W, elevation 606m) and has continuous data since 1953. The 4230 km<sup>2</sup> large, low-human impacted catchment is mainly evergreen needleleaf forested (83% of whole domain) on a loamy (63%) and loamy sandy (25%) soil (Fig. 3C and Fig. 3D).
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_3.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 3</b>: (A) Location of the Salmon River catchment (red polygon) in British Columbia, Canada. The watershed is 4230 km<sup>2</sup> and located around 700 km north of Vancouver. It is located in the Rocky Mountains with an elevation of 606 m above sea level at the streamflow gauge station of the Salmon River (08KC001). (B) The average monthly mean temperatures (red line) and average monthly precipitation is divided into rain (dark blue) and snow (light blue). Maps of (C) the four soil types and (D) four land cover types of the Salmon River catchment are provided. The colors indicate different soil and land use classes.
+    </figcaption>
+    </font>
+</figure>
+<div class="paragraph"><p><br></p></div>
+
+We selected several options for different processes in RAVEN for this study (Figure 1B). In total 108 discrete models can be setup with these options while the choice of the first option for each process resembles the HMETS model.
+
+
+
+
 
 ## MOPEX 12 using RAVEN hydrologic modeling framework
