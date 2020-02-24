@@ -53,7 +53,7 @@ As a real world example we analyzed the hydrologic modelling framework RAVEN wit
 
 We selected several options for different processes in RAVEN for this study (Figure 1B). In total 108 discrete models can be setup with these options while the choice of the first option for each process resembles the HMETS model. The Raven setup is using three artificial processes with 2 to 3 process options (see Figure 1B). The example codes are [here](https://github.com/julemai/xSSA/tree/master/examples/raven-salmon-river). The parameter ranges are given in `parameters.txt` while the parameters that are used for each option are listed in file `parameter-process-mapping.txt`. Raven needs five setup files (*.rvi, *.rvp, *.rvt, *.rvh, and *.rvc) that contain parameters and derived parameters. The template files are encoded in `raven_templates.py` and will be used to fill in sampled parameters. The script `raven_common.py` contains helper routines needed to run the model. 
 
-To run the Extended Sobol' Sensitivity Analysis xSSA you just need to execute the script `__run_xSSA.py`. It will run the analysis using 1000 Sobol' reference parameter sets if not otherwise specified (option `-n`). If you want to save the model runs in a Pickle file, use option `-o` to set the filename. The user also needs to assign a basin ID (`-i`) which is primarily used to create unique folder names in the temporary directory.
+To run the Extended Sobol' Sensitivity Analysis xSSA you just need to execute the script `__run_xSSA.py`. It will run the analysis using 1000 Sobol' reference parameter sets if not otherwise specified (option `-n`). If you want to save the model runs in a Pickle file, use option `-o` to set the filename. The user also needs to assign a basin ID (`-i`) which is primarily used to create unique folder names in the temporary directory but also to obtain basin metadata from the provided file `basin_physical_characteristics.txt`.
 
 ```(python)
 python __run_xSSA.py -n 1000 -o "raven-salmon_model_runs.pkl"  -i "08KC001"
@@ -91,3 +91,12 @@ python __run_xSSA.py -n 1000 -o "raven-salmon_model_runs.pkl"  -i "08KC001"
 
 
 ## MOPEX 12 using RAVEN hydrologic modeling framework
+
+The analysis for the 12 MOPEX benchmark catchments is following exactly the same procedure as for the Salmon River catchment.
+
+To run the analysis, for example, for the FRENCH BROAD RIVER AT ASHEVILLE catchment using K=1000 Sobol' reference parameter sets, one can run:
+```
+run __run_xSSA.py -n 1000 -o "raven-runs-03451500.pkl"  -i "03451500" 
+```
+
+Basin metadata are given in the file `basin_physical_characteristics.txt`.
