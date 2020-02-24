@@ -8,7 +8,7 @@ We provide some examples for the Extended Sobol' Sensitivity Analysis method tha
     <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_1.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 1</b>: The two model setups used in this study. (A) The first serves as an artificial benchmark model since sensitivities of parameters, process options and processes can be derived analytically. The benchmark example consists of three processes: <i>A</i>, <i>B</i>, and <i>C</i>. The three processes are connected through <i>A * B + C</i> to obtain the hypothetical model outputs. Processes <i>A</i> and <i>C</i> have two options, process <i>B</i> has three. The parameters <i>x<sub>i</sub></i> required for each process option are listed right of the respective process options. The parameters <i>x<sub>1</sub></i> and <i>x<sub>3</sub></i> appear in multiple process options and processes. The process formulations can be found in Eq.s 2-8 in our publication. (B) The second setup is used for a sensitivity analysis of the hydrologic modeling framework Raven. The three options <i>M<sub>i</sub></i> are used for the infiltration process, three options <i>N<sub>i</sub></i> for quickflow, two options <i>O<sub>i</sub></i> for evaporation, two options <i>P<sub>i</sub></i> for baseflow, and three options <i>Q<sub>i</sub></i> for snow balance. All other processes needed for the model are used with one fixed option, i.e., convolution for surface and delayed runoff <i>R<sub>1</sub></i> and <i>S<sub>1</sub></i>, respectively, Potential melt <i>T<sub>1</sub></i>, and Percolation <i>U<sub>1</sub></i>. The remaining processes also have only one option but none of them contains tunable parameters. They are merged to a "remaining" process <i>V<sub>1</sub></i>. The Raven model parameters <i>x<sub>1</sub></i> to <i>x<sub>30</sub></i> are listed right of the process options. Details about the chosen process options can be found in Appendix C Table C.1, and details on the model parameters and their ranges in Appendix C Table C.2 in our publication.
+    <figcaption width="50%"> <b>Figure 1</b>: The two model setups used in this study. (A) The first serves as an artificial benchmark model since sensitivities of parameters, process options and processes can be derived analytically. The benchmark example consists of three processes: <i>A</i>, <i>B</i>, and <i>C</i>. The three processes are connected through <i>A * B + C</i> to obtain the hypothetical model outputs. Processes <i>A</i> and <i>C</i> have two options, process <i>B</i> has three. The parameters <i>x<sub>i</sub></i> required for each process option are listed right of the respective process options. The parameters <i>x<sub>1</sub></i> and <i>x<sub>3</sub></i> appear in multiple process options and processes. The process formulations can be found in Eq.s 2-8 of our publication. (B) The second setup is used for a sensitivity analysis of the hydrologic modeling framework Raven. The three options <i>M<sub>i</sub></i> are used for the infiltration process, three options <i>N<sub>i</sub></i> for quickflow, two options <i>O<sub>i</sub></i> for evaporation, two options <i>P<sub>i</sub></i> for baseflow, and three options <i>Q<sub>i</sub></i> for snow balance. All other processes needed for the model are used with one fixed option, i.e., convolution for surface and delayed runoff <i>R<sub>1</sub></i> and <i>S<sub>1</sub></i>, respectively, Potential melt <i>T<sub>1</sub></i>, and Percolation <i>U<sub>1</sub></i>. The remaining processes also have only one option but none of them contains tunable parameters. They are merged to a "remaining" process <i>V<sub>1</sub></i>. The Raven model parameters <i>x<sub>1</sub></i> to <i>x<sub>30</sub></i> are listed right of the process options. Details about the chosen process options can be found in Appendix C Table C.1, and details on the model parameters and their ranges in Appendix C Table C.2 in our publication.
     </figcaption>
     </font>
 </figure>
@@ -28,7 +28,7 @@ The script will run the analysis for the weighted model if `do_weighted_model = 
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_4.png" width="70%" height="70%" />
+    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_3.png" width="70%" height="70%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 2</b>: Error between approximated and analytically derived theoretical Sobol' sensitivity index estimates <i>S<sub>i</sub><sup>(appr)</sup></i> and <i>S<sub>i</sub><sup>(theo)</sup></i>, respectively. The errors are derived for the main Sobol indexes <i>S<sub>i</sub></i> and the total Sobol indexes <i>ST<sub>i</sub><sup>(appr)</sup></i>. The analyses were performed for (A,B) model parameters, (C,D) process options, and (E,F) processes of the artificial benchmark model (Figure 1A). The analyses are performed using increasing numbers of Sobol' references sets <i>K</i>. Note that the x-axis is in logarithmic scale.
@@ -42,7 +42,7 @@ As a real world example we analyzed the hydrologic modelling framework RAVEN wit
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_3.png" width="70%" height="70%" />
+    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_2.png" width="70%" height="70%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 3</b>: (A) Location of the Salmon River catchment (red polygon) in British Columbia, Canada. The watershed is 4230 km<sup>2</sup> and located around 700 km north of Vancouver. It is located in the Rocky Mountains with an elevation of 606 m above sea level at the streamflow gauge station of the Salmon River (08KC001). (B) The average monthly mean temperatures (red line) and average monthly precipitation is divided into rain (dark blue) and snow (light blue). Maps of (C) the four soil types and (D) four land cover types of the Salmon River catchment are provided. The colors indicate different soil and land use classes.
@@ -59,7 +59,32 @@ To run the Extended Sobol' Sensitivity Analysis xSSA you just need to execute th
 python __run_xSSA.py -n 1000 -o "raven-salmon_model_runs.pkl"  -i "08KC001"
 ```
 
-**Please note** that you need to provide a Raven executable in the setup folder `examples/raven-salmon-river/model/Raven.exe`.
+**Please note**:
+* You need to provide a Raven executable in the setup folder `examples/raven-salmon-river/model/Raven.exe`.
+* The analysis using K=1000 Sobol' reference sets takes about 10-12 hours.
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_4.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 4</b>: Results of the Sobol' sensitivity analysis of the hydrologic modeling framework Raven. (A) The sensitivities of 30 model parameters (see Table C.2 in our publication) and 8 parameters <i>r<sub>i</sub></i> that are used to determine the weights of process options are estimated. The Sobol' sensitivity index estimates are determines also for (B) 17 process options and (C) the 9 processes. The different colors indicate the association of parameters and process options to the nine processes. Parameters <i>x<sub>29</sub></i> and <i>x<sub>30</sub></i> are associated with several process options and are not colored but gray. The Sobol' main and total effects are shown (dark and light colored bars, respectively). All sensitivity index estimates shown are originally time-dependent and are aggregated as variance-weighted averages (Eq.s 15 and 16 of our publication). The average weights over the course of the year are shown in Figure 5.
+    </figcaption>
+    </font>
+</figure>
+<div class="paragraph"><p><br></p></div>
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_5.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 5</b>: Results of the Sobol' sensitivity analysis of the hydrologic modeling framework Raven. The sensitivities of nine processes are shown as their averages per day of the year (colored bars). The simulation period is 1991 to 2010. The sensitivities are normalized such that they sum up to 1.0 at every day of the year (Eq. 17 of our publication). The sensitivities are variance-weighted averages (Eq. 16 of our publication). The (average) weight of each day of the year is shown as a black line. The weights for every time step are determined by the average simulated discharge at this time step (<i>V(t)</i> in Eq. 16 of our publication). The time-aggregated sensitivity index estimates of the nine processes is shown in Figure 4C.
+    </figcaption>
+    </font>
+</figure>
+<div class="paragraph"><p><br></p></div>
+
 
 
 
