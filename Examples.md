@@ -59,6 +59,8 @@ To run the Extended Sobol' Sensitivity Analysis xSSA you just need to execute th
 python __run_xSSA.py -n 1000 -o "raven-salmon_model_runs.pkl"  -i "08KC001"
 ```
 
+**Please note** that you need to provide a Raven executable in the setup folder `examples/raven-salmon-river/model/Raven.exe`.
+
 
 
 
