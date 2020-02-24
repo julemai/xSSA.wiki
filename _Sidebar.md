@@ -8,6 +8,4 @@ This project was funded under the IMPC project of Global Water Futures program.
 Table of contents
 
 - [[Home]]
-- [[Step-by-step tutorial]]
 - [[Examples]]
-- [[Setup your own model]]
