@@ -5,7 +5,7 @@ We provide some examples for the Extended Sobol' Sensitivity Analysis method tha
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_1.png" width="90%" height="90%" />
+    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_1.png" width="70%" height="70%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 1</b>: The two model setups used in this study. (A) The first serves as an artificial benchmark model since sensitivities of parameters, process options and processes can be derived analytically. The benchmark example consists of three processes: <i>A</i>, <i>B</i>, and <i>C</i>. The three processes are connected through <i>A * B + C</i> to obtain the hypothetical model outputs. Processes <i>A</i> and <i>C</i> have two options, process <i>B</i> has three. The parameters <i>x<sub>i</sub></i> required for each process option are listed right of the respective process options. The parameters <i>x<sub>1</sub></i> and <i>x<sub>3</sub></i> appear in multiple process options and processes. The process formulations can be found in Eq.s 2-8 in our publication. (B) The second setup is used for a sensitivity analysis of the hydrologic modeling framework Raven. The three options <i>M<sub>i</sub></i> are used for the infiltration process, three options <i>N<sub>i</sub></i> for quickflow, two options <i>O<sub>i</sub></i> for evaporation, two options <i>P<sub>i</sub></i> for baseflow, and three options <i>Q<sub>i</sub></i> for snow balance. All other processes needed for the model are used with one fixed option, i.e., convolution for surface and delayed runoff <i>R<sub>1</sub></i> and <i>S<sub>1</sub></i>, respectively, Potential melt <i>T<sub>1</sub></i>, and Percolation <i>U<sub>1</sub></i>. The remaining processes also have only one option but none of them contains tunable parameters. They are merged to a "remaining" process <i>V<sub>1</sub></i>. The Raven model parameters <i>x<sub>1</sub></i> to <i>x<sub>30</sub></i> are listed right of the process options. Details about the chosen process options can be found in Appendix C Table C.1, and details on the model parameters and their ranges in Appendix C Table C.2 in our publication.
@@ -16,6 +16,27 @@ We provide some examples for the Extended Sobol' Sensitivity Analysis method tha
 
 ## Benchmark model
 
+The benchmark model is using three artificial processes with 2 to 3 process options (see Figure 1A). The example codes are [here](https://github.com/julemai/xSSA/tree/master/examples/benchmark). The parameter ranges are given in `parameters.txt` while the parameters that are used for each option are listed in file `parameter-process-mapping.txt`. 
+
+To run the Extended Sobol' Sensitivity Analysis xSSA you just need to execute the script `__run_xSSA.py`. It will run the analysis using 1000 Sobol' reference parameter sets if not otherwise specified (option `-n`). If you want to save the model runs in a Pickle file, use option `-o` to set the filename. 
+
+```(python)
+python __run_xSSA.py -n 1000 -o "benchamrk_model_runs.pkl"
+```
+
+The script will run the analysis for the weighted model if `do_weighted_model = True` in `__run_xSSA.py` (line 62). It will also analyze the 12 individual models that can be setup with the combinations of different process options if `do_individual_models = True` in `__run_xSSA.py` (line 63). The numerical Sobol' indexes will be compared to the theoretical values that were derived using Mathematica. The error is converging to zero with increasing numbers of reference parameter sets _K_ (specified through option `-n`).
+
+<figure>
+    <p align="center">
+    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_4.png" width="70%" height="70%" />
+    </p>
+    <font size="1">
+    <figcaption width="50%"> <b>Figure 2</b>: Error between approximated and analytically derived theoretical Sobol' sensitivity index estimates <i>S<sub>i</sub><sup>(appr)</sup></i> and <i>S<sub>i</sub><sup>(theo)</sup></i>, respectively. The errors are derived for the main Sobol indexes <i>S<sub>i</sub></i> and the total Sobol indexes <i>ST<sub>i</sub><sup>(appr)</sup></i>. The analyses were performed for (A,B) model parameters, (C,D) process options, and (E,F) processes of the artificial benchmark model (Figure 1A). The analyses are performed using increasing numbers of Sobol' references sets <i>K</i>. Note that the x-axis is in logarithmic scale.
+    </figcaption>
+    </font>
+</figure>
+
+ 
 
 
 ## Salmon River catchment using RAVEN hydrologic modeling framework
