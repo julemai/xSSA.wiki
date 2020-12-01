@@ -27,7 +27,7 @@ The script will run the analysis for the weighted model if `do_weighted_model = 
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_3.png" width="70%" height="70%" />
+    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_4.png" width="70%" height="70%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 2</b>: Error between approximated and analytically derived theoretical Sobol' sensitivity index estimates <i>S<sub>i</sub><sup>(appr)</sup></i> and <i>S<sub>i</sub><sup>(theo)</sup></i>, respectively. The errors are derived for the main Sobol indexes <i>S<sub>i</sub></i> and the total Sobol indexes <i>ST<sub>i</sub><sup>(appr)</sup></i>. The analyses were performed for (A,B) model parameters, (C,D) process options, and (E,F) processes of the artificial benchmark model (Figure 1A). The analyses are performed using increasing numbers of Sobol' references sets <i>K</i>. Note that the x-axis is in logarithmic scale.
@@ -64,7 +64,7 @@ python __run_xSSA.py -n 1000 -o "raven-salmon_model_runs.pkl"  -i "08KC001"
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_4.png" width="70%" height="70%" />
+    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_5.png" width="70%" height="70%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 4</b>: Results of the Sobol' sensitivity analysis of the hydrologic modeling framework Raven. (A) The sensitivities of 30 model parameters (see Table C.2 in our publication) and 8 parameters <i>r<sub>i</sub></i> that are used to determine the weights of process options are estimated. The Sobol' sensitivity index estimates are determines also for (B) 17 process options and (C) the 9 processes. The different colors indicate the association of parameters and process options to the nine processes. Parameters <i>x<sub>29</sub></i> and <i>x<sub>30</sub></i> are associated with several process options and are not colored but gray. The Sobol' main and total effects are shown (dark and light colored bars, respectively). All sensitivity index estimates shown are originally time-dependent and are aggregated as variance-weighted averages (Eq.s 15 and 16 of our publication). The average weights over the course of the year are shown in Figure 5.
@@ -75,7 +75,7 @@ python __run_xSSA.py -n 1000 -o "raven-salmon_model_runs.pkl"  -i "08KC001"
 
 <figure>
     <p align="center">
-    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_5.png" width="70%" height="70%" />
+    <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_6.png" width="70%" height="70%" />
     </p>
     <font size="1">
     <figcaption width="50%"> <b>Figure 5</b>: Results of the Sobol' sensitivity analysis of the hydrologic modeling framework Raven. The sensitivities of nine processes are shown as their averages per day of the year (colored bars). The simulation period is 1991 to 2010. The sensitivities are normalized such that they sum up to 1.0 at every day of the year (Eq. 17 of our publication). The sensitivities are variance-weighted averages (Eq. 16 of our publication). The (average) weight of each day of the year is shown as a black line. The weights for every time step are determined by the average simulated discharge at this time step (<i>V(t)</i> in Eq. 16 of our publication). The time-aggregated sensitivity index estimates of the nine processes is shown in Figure 4C.
