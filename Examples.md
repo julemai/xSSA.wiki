@@ -59,8 +59,8 @@ python __run_xSSA.py -n 1000 -o "nc"  -i "08KC001"
 ```
 
 **Please note**:
-* You need to provide a Raven executable in the setup folder `examples/raven-salmon-river/model/Raven.exe`.
-* The analysis using K=1000 Sobol' reference sets takes about 10-12 hours.
+* You need to provide a Raven executable in the setup folder `examples/data_in/data_model/Raven.exe`.
+* The analysis using K=1000 Sobol' reference sets **takes about 24 hours**. Maybe start with setting `-n 10`.
 
 <figure>
     <p align="center">
