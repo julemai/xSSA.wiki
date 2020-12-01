@@ -55,7 +55,11 @@ We selected several options for different processes in RAVEN for this study (Fig
 To run the Extended Sobol' Sensitivity Analysis xSSA you just need to execute the script `__run_xSSA.py`. It will run the analysis using 1000 Sobol' reference parameter sets if not otherwise specified (option `-n`). If you want to save the model runs in a Pickle file, use option `-o` and set it to `"pkl"`. If you want to save the model runs in a NetCDF file, use option `-o` and set it to `"nc"`.  The user also needs to assign a basin ID (`-i`) which is primarily used to create unique folder names in the temporary directory but also to obtain basin metadata from the provided file `basin_physical_characteristics.txt`.
 
 ```(python)
+# takes about 24 hours (results used for publication)
 python __run_xSSA.py -n 1000 -o "nc"  -i "08KC001"
+
+# takes about 5 min (good for some testing but do not rely on Sobol' indexes derived)
+python __run_xSSA.py -n 2 -o "nc"  -i "08KC001"
 ```
 
 The results will be stored in a Pickle or NetCDF file (depending on what you set for `-o`). The file will be located in `examples/data_out/08KC001/results_nsets1000.nc`.
