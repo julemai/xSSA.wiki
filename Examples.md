@@ -58,6 +58,8 @@ To run the Extended Sobol' Sensitivity Analysis xSSA you just need to execute th
 python __run_xSSA.py -n 1000 -o "nc"  -i "08KC001"
 ```
 
+The results will be stored in a Pickle or NetCDF file (depending on what you set for `-o`). The file will be located in `examples/data_out/08KC001/results_nsets1000.nc`.
+
 **Please note**:
 * You need to provide a Raven executable in the setup folder `examples/data_in/data_model/Raven.exe`.
 * The analysis using K=1000 Sobol' reference sets **takes about 24 hours**. Maybe start with setting `-n 10`.
