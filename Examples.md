@@ -44,7 +44,7 @@ As a real world example we analyzed the hydrologic modelling framework RAVEN wit
     <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_2.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 3</b>: (A) Location of the Salmon River catchment (red polygon) in British Columbia, Canada. The watershed is 4230 km<sup>2</sup> and located around 700 km north of Vancouver. It is located in the Rocky Mountains with an elevation of 606 m above sea level at the streamflow gauge station of the Salmon River (08KC001). (B) The average monthly mean temperatures (red line) and average monthly precipitation is divided into rain (dark blue) and snow (light blue). Maps of (C) the four soil types and (D) four land cover types of the Salmon River catchment are provided. The colors indicate different soil and land use classes.
+    <figcaption width="50%"> <b>Figure 3</b>: (A) Location of the Salmon River catchment (red polygon) in British Columbia, Canada. The watershed is 4230 km<sup>2</sup> and located around 700 km north of Vancouver. It is located in the Rocky Mountains with an elevation of 606 m above sea level at the streamflow gauge station of the Salmon River (08KC001). (B) The average monthly mean temperatures (red line) and average monthly precipitation is divided into rain (dark blue) and snow (light blue). Maps of (C) the four soil types based on the Harmonized World Soil Data (HWSD; 30'') (Nachtergaele et al., 2010) and (D) four land cover types based on the MCD12Q1 MODIS/Terra+Aqua Land Cover (500m) (Friedl and Sulla-Menashe, 2015) of the Salmon River catchment are provided. The colors indicate different soil and land use classes.
     </figcaption>
     </font>
 </figure>
