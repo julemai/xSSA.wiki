@@ -30,7 +30,7 @@ The script will run the analysis for the weighted model if `do_weighted_model = 
     <img src="https://github.com/julemai/xSSA/wiki/images/figures/figure_4.png" width="70%" height="70%" />
     </p>
     <font size="1">
-    <figcaption width="50%"> <b>Figure 2</b>: Error between approximated and analytically derived theoretical Sobol' sensitivity index estimates <i>S<sub>i</sub><sup>(appr)</sup></i> and <i>S<sub>i</sub><sup>(theo)</sup></i>, respectively. The errors are derived for the main Sobol indexes <i>S<sub>i</sub></i> and the total Sobol indexes <i>ST<sub>i</sub><sup>(appr)</sup></i>. The analyses were performed for (A,B) model parameters, (C,D) process options, and (E,F) processes of the artificial benchmark model (Figure 1A). The analyses are performed using increasing numbers of Sobol' references sets <i>K</i>. Note that the x-axis is in logarithmic scale.
+    <figcaption width="50%"> <b>Figure 2</b>: Error between xSSA approximated and analytically-derived theoretical Sobol' sensitivity index estimates <i>S<sub>i</sub><sup>(appr)</sup></i> and <i>S<sub>i</sub><sup>(theo)</sup></i>, respectively. The errors are derived for the main Sobol indexes <i>S<sub>i</sub></i> and the total Sobol indexes <i>ST<sub>i</sub><sup>(appr)</sup></i>. The analyses were performed for (A,B) model parameters, (C,D) process options, and (E,F) processes of the shared-parameter benchmark model (Figure 1B). The analyses are performed using increasing numbers of Sobol' references sets <i>K</i>. Note that the x-axis is in logarithmic scale.
     </figcaption>
     </font>
 </figure>
