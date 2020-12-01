@@ -14,8 +14,16 @@ We provide the examples that were used in our publication:
 - Salmon River catchment using RAVEN modeling framework (see [here](https://github.com/julemai/xSSA/wiki/Examples#salmon-river-catchment-using-raven-hydrologic-modeling-framework))
 
 ## Citation
+
+### Journal Publication
 Mai, J., Craig, J. R., and Tolson, B. A. (2020).<br>
 Simultaneously Determining Global Sensitivities of Model Parameters and Model Structure. <br>
 *Hydrol. Earth Syst. Sci.*, accepted. <br>
 https://doi.org/10.5194/hess-2020-215
+
+### Code Publication
+Mai, J., Craig, J. R., and Tolson, B. A. (2020).<br>
+Simultaneously Determining Global Sensitivities of Model Parameters and Model Structure. <br>
+*Zenodo*<br>
+https://doi.org/10.5281/zenodo.???
 
