@@ -24,7 +24,7 @@ python __run_benchmark_DVM.py
 python __run_benchmark_xSSA.py 
 ```
 
-The script will run the analysis for the weighted model if `do_weighted_model = True` in `__run_xSSA.py` (line 62). It will also analyze the 12 individual models that can be setup with the combinations of different process options if `do_individual_models = True` in `__run_xSSA.py` (line 63). The numerical Sobol' indexes will be compared to the theoretical values that were derived using Mathematica. The error is converging to zero with increasing numbers of reference parameter sets _K_ (specified through option `-n`).
+The numerical Sobol' indexes can then be compared to the theoretical values that were derived using Mathematica. The error is converging to zero with increasing numbers of reference parameter sets _K_ (specified through option `-n`).
 
 <figure>
     <p align="center">
