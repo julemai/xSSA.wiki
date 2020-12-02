@@ -15,12 +15,13 @@ We provide some examples for the Extended Sobol' Sensitivity Analysis xSSA metho
 
 ## Benchmark model
 
-The benchmark model is using three artificial processes with 2 to 3 process options (see Figure 1A). The example codes are [here](https://github.com/julemai/xSSA/tree/master/examples/benchmark). The parameter ranges are given in `parameters.txt` while the parameters that are used for each option are listed in file `parameter-process-mapping.txt`. 
+The two benchmark models with disjoint parameters (Figure 1A) and shared parameters (Figure 1B) are using three artificial processes with 2 to 3 process options. The example codes are [here](https://github.com/julemai/xSSA/tree/master/examples/scripts). The parameter ranges are given in `examples/data_in/data_model/benchmark/parameters.txt`. 
 
-To run the Extended Sobol' Sensitivity Analysis xSSA you just need to execute the script `__run_xSSA.py`. It will run the analysis using 1000 Sobol' reference parameter sets if not otherwise specified (option `-n`). If you want to save the model runs in a Pickle file, use option `-o` to set the filename. 
+To run the Extended Sobol' Sensitivity Analysis xSSA you just need to execute the script `__run_benchmark_DVM.py` or `__run_benchmark_xSSA.py`. The first will run the analysis using the approach of the Discrete Value Method (DVM; Baroni and Tarantola, 2014) while the second one is the method proposed here (xSSA; Mai et al. 2020). Both will run the analysis using a range of Sobol' reference parameter sets K (50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000). The results will be saved in a Pickle file in the folder `examples/data_out/benchmark/results_<setup>-benchmark-model_<method>.pkl` where `<setup>` is either "disjoint" (Figure 1A) or "shared" (Figure 1B) and `<method>` is either "DVM" or "xSSA". 
 
 ```(python)
-python __run_xSSA.py -n 1000 -o "benchmark_model_runs.pkl"
+python __run_benchmark_DVM.py 
+python __run_benchmark_xSSA.py 
 ```
 
 The script will run the analysis for the weighted model if `do_weighted_model = True` in `__run_xSSA.py` (line 62). It will also analyze the 12 individual models that can be setup with the combinations of different process options if `do_individual_models = True` in `__run_xSSA.py` (line 63). The numerical Sobol' indexes will be compared to the theoretical values that were derived using Mathematica. The error is converging to zero with increasing numbers of reference parameter sets _K_ (specified through option `-n`).
@@ -50,7 +51,7 @@ As a real world example we analyzed the hydrologic modelling framework RAVEN wit
 </figure>
 <div class="paragraph"><p><br></p></div>
 
-We selected several options for different processes in RAVEN for this study (Figure 1C). In total 108 discrete models can be setup with these options while the choice of the first option for each process resembles the HMETS model. The Raven setup is using three artificial processes with 2 to 3 process options (see Figure 1C). The example codes are [here](https://github.com/julemai/xSSA/tree/master/examples/scripts). The parameter ranges are given in `examples/data_in/data_model/parameters.txt`. Raven needs five setup files (*.rvi, *.rvp, *.rvt, *.rvh, and *.rvc) that contain parameters and derived parameters. The template files are encoded in `raven_templates.py` and will be used to fill in sampled parameters. The script `raven_common.py` contains helper routines needed to run the model.
+We selected several options for different processes in RAVEN for this study (Figure 1C). In total 108 discrete models can be setup with these options while the choice of the first option for each process resembles the HMETS model. The Raven setup is using three artificial processes with 2 to 3 process options (see Figure 1C). The example codes are [here](https://github.com/julemai/xSSA/tree/master/examples/scripts). The parameter ranges are given in `examples/data_in/data_model/08KC001/parameters.txt`. Raven needs five setup files (*.rvi, *.rvp, *.rvt, *.rvh, and *.rvc) that contain parameters and derived parameters. The template files are encoded in `raven_templates.py` and will be used to fill in sampled parameters. The script `raven_common.py` contains helper routines needed to run the model.
 
 To run the Extended Sobol' Sensitivity Analysis xSSA you just need to execute the script `__run_xSSA.py`. It will run the analysis using 1000 Sobol' reference parameter sets if not otherwise specified (option `-n`). If you want to save the model runs in a Pickle file, use option `-o` and set it to `"pkl"`. If you want to save the model runs in a NetCDF file, use option `-o` and set it to `"nc"`.  The user also needs to assign a basin ID (`-i`) which is primarily used to create unique folder names in the temporary directory but also to obtain basin metadata from the provided file `basin_physical_characteristics.txt`.
 
@@ -65,7 +66,7 @@ python __run_xSSA.py -n 10 -o "nc"  -i "08KC001"
 The results will be stored in a Pickle or NetCDF file (depending on what you set for `-o`). The file will be located in `examples/data_out/08KC001/results_nsets1000.nc`.
 
 **Please note**:
-* You need to provide a Raven executable in the setup folder `examples/data_in/data_model/Raven.exe`.
+* You need to provide a Raven executable in the setup folder `examples/data_in/data_model/08KC001/Raven.exe`.
 * The analysis using K=1000 Sobol' reference sets **takes about 24 hours**. Maybe start with setting `-n 10`.
 
 <figure>
