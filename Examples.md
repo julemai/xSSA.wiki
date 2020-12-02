@@ -1,5 +1,5 @@
 We provide some examples for the Extended Sobol' Sensitivity Analysis xSSA method that is not only able to estimate parametric sensitivities but also the sensitivity of process options and processes. We use the examples used in our <a href="https://doi.org/10.5194/hess-2020-215"> publication</a>:
-1. [Benchmark model](#benchmark-model) (Setup A and B in Figure 1)
+1. [Benchmark models](#benchmark-models) (Setup A and B in Figure 1)
 2. [Salmon River catchment using RAVEN hydrologic modelling framework](#salmon-river-catchment-using-raven-hydrologic-modeling-framework) (Setup C in Figure 1)
 
 <figure>
@@ -13,7 +13,7 @@ We provide some examples for the Extended Sobol' Sensitivity Analysis xSSA metho
 </figure>
 
 
-## Benchmark model
+## Benchmark models
 
 The two benchmark models with disjoint parameters (Figure 1A) and shared parameters (Figure 1B) are using three artificial processes with 2 to 3 process options. The example codes are [here](https://github.com/julemai/xSSA/tree/master/examples/scripts). The parameter ranges are given in `examples/data_in/data_model/benchmark/parameters.txt`. 
 
